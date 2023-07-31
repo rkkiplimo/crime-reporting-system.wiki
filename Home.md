@@ -1,7 +1,10 @@
 Description:
+
 The Online Crime Reporting System is a web application that aims to provide efficient crime management solutions. The system offers a user-friendly interface with distinct login pages for users. Users can register, log in, and file complaints, which are then randomly assigned to the nearest police officer. Police officers can update case details. The station in charge portal allows viewing of all assigned cases and adding police officers to the respective police station. 
+
 Problem that the app is trying to address
 The Online Crime Reporting System addresses the problem of inefficient crime management and reporting processes. Traditional methods of reporting crimes often involve complex paperwork, long waiting times, and manual case assignment, leading to delays and potential mishandling of cases. By providing an online platform, the app streamlines the crime reporting process, enables swift assignment of cases to the nearest police officers, and allows for real-time updates and collaboration between users, police officers, and station in charges. This solution aims to improve the efficiency, transparency, and effectiveness of crime reporting and management, ultimately contributing to a safer and more secure community.
+
 In Scope (Functionalities):
 1. User Registration and Login: Users can create an account and log in to access the system.
 2. Complaint Filing: Registered users can file complaints regarding criminal activities.
